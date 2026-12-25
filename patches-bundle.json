@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-12-25T14:42:17",
+  "description": "A live waveform behind your prompts\n\n### Changes\n\n* **Gboard:** New recording animation: a soft, connected waveform of your voice flows from the microphone to the left behind the prompts\n* **Gboard:** Choose between none, moving light and waveform under Turbo-Type, Behavior, Recording animation; your earlier moving light setting is kept\n* **Gboard:** Prompt buttons turn slightly translucent while the waveform is shown, so names and timer stay readable",
+  "download_url": "https://raw.githubusercontent.com/bjspi/gboard-turbotyper-patches/ecd13f3548cdf09f171a1d67626b066a87b0219c/patches-gboard.mpp",
+  "signature_download_url": "",
+  "version": "5.1.0.8"
+}
