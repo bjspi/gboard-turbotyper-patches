@@ -1,0 +1,7 @@
+{
+  "created_at": "2027-01-01T15:48:53",
+  "description": "Adjust reply options by voice or text\n\n### Changes\n\n* **Gboard:** Say or type what should change about the suggested replies, without new screenshots\n* **Gboard:** Choose 1 to 5 replies right in the reply panel, also without a template\n* **Gboard:** Rewording prompts use the whole text when nothing is selected\n* **Gboard:** Discarding a reply can also delete its screenshots, after asking you\n* **Gboard:** Cancelling a request for more replies keeps the earlier ones\n* **Gboard:** Notices close by themselves, and screenshots are prepared while you speak",
+  "download_url": "https://raw.githubusercontent.com/bjspi/gboard-turbotyper-patches/e993209bd4a2f1e1e4ccaa15a1e5cdce7b87d4b5/patches-gboard.mpp",
+  "signature_download_url": "",
+  "version": "5.1.0.12"
+}
